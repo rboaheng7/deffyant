@@ -1,0 +1,102 @@
+/* Deffyant — modern Gen Z motivational design */
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#ff7a59;
+  --accent-2:#7c5cff;
+  --glass: rgba(255,255,255,0.04);
+  --white:#ffffff;
+}
+/* Light theme overrides when data-theme="light" is set on <html> */
+[data-theme="light"]{
+  --bg: #ffffff;
+  --card: #f6f7fb;
+  --muted: #6b7280;
+  --accent: #ff7a59;
+  --accent-2: #7c5cff;
+  --glass: rgba(0,0,0,0.04);
+  --white: #0b1220;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial; margin:0; color:var(--white); background:linear-gradient(180deg,#07090f 0%, #0b1220 100%); -webkit-font-smoothing:antialiased; transition:background 220ms ease,color 220ms ease}
+/* adapt background for light theme using CSS variable fallback */
+[data-theme="light"] body{ background: linear-gradient(180deg,#ffffff 0%, #f3f6f9 100%); color: var(--white) }
+.container{max-width:1100px;margin:0 auto;padding:1.25rem}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+.brand{display:flex;align-items:center;gap:0.75rem;text-decoration:none;color:inherit}
+.logo{width:64px;height:64px;object-fit:contain;border-radius:8px;background:#ffffff;padding:6px}
+/* wordmark logo file styling (SVG) */
+.logo-wordmark{width:auto;height:56px;padding:0;background:transparent}
+.footer-logo.logo-wordmark{height:72px}
+.brand-name{font-weight:700;font-size:1.15rem}
+.brand-tag{display:block;font-size:0.75rem;color:var(--muted)}
+.nav{display:flex;gap:1rem;align-items:center}
+.nav a{color:var(--white);text-decoration:none;padding:0.5rem}
+.nav-toggle{display:none;background:transparent;border:0;color:var(--white);font-size:1.5rem}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:0.4rem;padding:0.25rem 0.55rem;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:var(--glass);color:var(--white);cursor:pointer;font-size:0.95rem}
+.theme-toggle .icon{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;opacity:0.45;transition:all 180ms ease}
+.theme-toggle .icon.moon{margin-right:6px}
+.theme-toggle .icon.sun{margin-left:6px}
+.theme-toggle .icon.active{opacity:1;transform:translateY(-1px)}
+.theme-toggle[aria-pressed="true"]{box-shadow:0 6px 18px rgba(0,0,0,0.25)}
+.btn{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:0.5rem 0.9rem;border-radius:10px;color:var(--white);cursor:pointer}
+.btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#061027;border:0}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.08)}
+.btn-ghost{background:transparent;border:0}
+.lead{color:var(--muted);max-width:60ch}
+.hero{padding:3rem 0}
+.hero-grid{display:grid;grid-template-columns:1fr 480px;gap:2rem;align-items:center}
+.hero-content h1{font-size:2.25rem;line-height:1.05;margin:0 0 0.5rem;font-family:Poppins,Inter}
+.hero-media img{width:100%;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+.features{padding:2rem 0}
+.feature-cards{display:flex;gap:1rem}
+.card{background:var(--card);padding:1.2rem;border-radius:12px;flex:1}
+.spotlight{padding:2rem 0}
+.mentors-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.mentor-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:1rem;border-radius:12px;text-align:center}
+.mentor-card img{width:100%;height:170px;object-fit:cover;border-radius:8px}
+.courses-preview{padding:2rem 0}
+.courses-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.course-card{background:var(--card);border-radius:12px;overflow:hidden}
+.course-card img{width:100%;height:160px;object-fit:cover}
+.course-body{padding:1rem}
+.resources-grid{display:flex;gap:1rem}
+.resource{display:block;background:var(--card);padding:1rem;border-radius:10px;color:var(--white);text-decoration:none}
+.cta{padding:2rem 0;text-align:center}
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:1.5rem 0;margin-top:2rem;color:var(--muted)}
+.footer-grid{display:flex;gap:1rem;align-items:center;justify-content:space-between}
+.footer-worldclass{gap:2rem;padding:2rem 1rem}
+.footer-col{flex:1}
+.footer-logo{width:72px;height:72px;object-fit:contain;background:#fff;padding:8px;border-radius:10px}
+.footer-brand .muted{max-width:280px}
+.footer-links ul,.footer-resources ul{list-style:none;padding:0;margin:0}
+.footer-links li,.footer-resources li{margin:0.35rem 0}
+.footer-links a,.footer-resources a{color:var(--white);text-decoration:none}
+.subscribe-form{display:flex;gap:0.5rem;margin-top:0.5rem}
+.subscribe-form input{flex:1;padding:0.5rem;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--white)}
+.theme-toggle svg{width:18px;height:18px}
+.social{display:flex;gap:0.5rem;margin-top:0.75rem}
+.social-link{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.03);color:var(--white);text-decoration:none}
+.small{font-size:0.85rem}
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.8));z-index:60}
+.modal[aria-hidden="false"]{display:flex}
+.modal-content{background:var(--card);padding:1.25rem;border-radius:12px;max-width:420px;width:100%}
+.modal-close{background:transparent;border:0;color:var(--muted);font-size:1.5rem;float:right}
+.muted{color:var(--muted)}
+.mentor-full{display:flex;gap:1rem;background:var(--card);padding:1rem;border-radius:12px;margin-bottom:1rem}
+.mentor-full img{width:160px;height:120px;object-fit:cover;border-radius:10px}
+.course-full{display:flex;gap:1rem;background:var(--card);padding:1rem;border-radius:12px;margin-bottom:1rem}
+.contact-form{display:grid;gap:0.75rem;max-width:600px}
+.contact-form input,.contact-form textarea{padding:0.75rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .mentors-grid{grid-template-columns:repeat(2,1fr)}
+  .courses-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .nav{display:none}
+  .nav-toggle{display:block}
+  .mentors-grid{grid-template-columns:1fr}
+  .footer-grid{flex-direction:column;align-items:flex-start}
+}

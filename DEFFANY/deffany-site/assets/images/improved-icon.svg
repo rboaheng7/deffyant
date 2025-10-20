@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="titleDesc">
+  <title id="titleDesc">Improved Thinkability — sketched icon</title>
+  <desc>Hand-sketched brain with spark and neuron lines representing improved thinking and creativity.</desc>
+
+  <rect width="100%" height="100%" fill="none"/>
+
+  <g fill="none" stroke="#1e1e1e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 40c-6 8-4 20 6 26 8 5 14 6 23 5 9-1 18-5 24-12 6-7 6-18 1-26-5-9-15-12-24-11-7 1-12 4-18 7-5 3-13 3-15 11z"/>
+  </g>
+
+  <g fill="none" stroke="#1e1e1e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 48c6-2 10-1 14 2"/>
+    <path d="M62 52c3 4 6 6 8 9"/>
+  </g>
+
+  <g transform="translate(84,18) scale(0.9)">
+    <path d="M6 2c5 1 7 6 6 9-1 3-4 4-6 5-1 1-1 2-1 3h-2c0-1 0-2-1-3-2-1-5-2-6-5-1-3 1-8 6-9 2 0 3 0 4 0z" fill="#ffce55" stroke="#d48b14" stroke-width="1"/>
+    <path d="M6 13v3" stroke="#d48b14" stroke-width="1"/>
+  </g>
+
+  <g fill="#ff7a59">
+    <circle cx="18" cy="22" r="2"/>
+    <circle cx="96" cy="36" r="2"/>
+    <circle cx="82" cy="74" r="2"/>
+  </g>
+
+  <circle cx="60" cy="60" r="56" fill="none" stroke="#e6e6e6" stroke-width="1"/>
+</svg>

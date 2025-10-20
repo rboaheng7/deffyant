@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Deffyant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="../LOGO/iconlogosecondary.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+  <img src="../LOGO/mainlogotype.svg" alt="Deffyant logo" class="logo logo-wordmark">
+        <div class="brand-text">
+          <span class="brand-name">Deffyant</span>
+          <span class="brand-tag">Mentorship & Motivation</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="mentors.html">Mentors</a>
+        <a href="courses.html">Courses</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html" class="btn btn-ghost">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact & Sign Up</h1>
+  <p class="lead">Reach out to join Deffyant, book a mentor, or publish a course as a mentor.</p>
+
+    <form class="contact-form" id="contact-form">
+      <label>Full name <input type="text" id="name" required></label>
+      <label>Email <input type="email" id="email" required></label>
+      <label>Message <textarea id="message" rows="5" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send Message</button>
+      <p id="contact-msg" class="muted"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid footer-worldclass">
+      <div class="footer-col footer-brand">
+  <img src="../LOGO/site-icon.svg" alt="Deffyant" class="logo footer-logo logo-wordmark">
+  <p class="muted">Deffyant — Mentorship & Motivation. Connect with mentors, enroll in high-impact courses, and download motivational resources.</p>
+      </div>
+      <div class="footer-col footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="mentors.html">Find Mentors</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-resources">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="https://unsplash.com/s/photos/motivation" target="_blank" rel="noopener noreferrer">Inspiring Photos</a></li>
+          <li><a href="https://www.pexels.com/search/motivation/" target="_blank" rel="noopener noreferrer">Motivational Videos</a></li>
+          <li><a href="#">Worksheets & Prompts</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Stay Updated</h4>
+        <p class="muted">Subscribe to our newsletter for course previews and motivational packs.</p>
+        <form id="subscribe-form" class="subscribe-form">
+          <input type="email" id="subscribe-email" placeholder="you@domain.com" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+        <div class="social">
+          <a href="#" class="social-link" aria-label="Instagram" data-href="https://instagram.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#" class="social-link" aria-label="Twitter" data-href="https://twitter.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0016.5 3c-2.5 0-4.5 2.27-3.9 4.63A12.94 12.94 0 013 4s-4 9 5 13a13 13 0 01-8 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+  <p class="muted small">&copy; <span id="year-5"></span> Deffyant. <a href="#" class="muted">Privacy</a> · <a href="#" class="muted">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Deffyant — Mentorship & Motivation</title>
+  <meta name="description" content="Deffyant — Mentorship & Motivation. Connect with mentors, take motivational courses, and download inspiring resources.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="../LOGO/iconlogosecondary.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+  <img src="../LOGO/iconlogosecondary.png" alt="Deffyant logo" class="logo logo-wordmark">
+        <div class="brand-text">
+          <span class="brand-name">Deffyant</span>
+          <span class="brand-tag">Mentorship & Motivation</span>
+        </div>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open navigation">☰</button>
+      <nav class="nav" id="site-nav">
+        <a href="index.html">Home</a>
+        <a href="mentors.html">Mentors</a>
+        <a href="courses.html">Courses</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html" class="btn btn-ghost">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch between dark and light">
+          <span class="icon moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="icon sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4M12 7a5 5 0 100 10 5 5 0 000-10z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Find your mentor. Fuel your future.</h1>
+          <p class="lead">Join Deffyant — a modern mentorship platform where mentors publish motivational courses and mentees grow with purpose. Inspiring resources, short video lessons, and 1:1 mentoring.</p>
+          <div class="hero-cta">
+            <a href="mentors.html" class="btn btn-primary">Find a Mentor</a>
+            <a href="courses.html" class="btn btn-outline">Browse Courses</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="motivational" />
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <div class="feature-cards">
+        <article class="card">
+          <h3>1:1 Mentorship</h3>
+          <p>Match with industry mentors for weekly sessions and personalised action plans.</p>
+        </article>
+        <article class="card">
+          <h3>Motivational Courses</h3>
+          <p>Short, high-impact courses published by mentors — learn at your pace.</p>
+        </article>
+        <article class="card">
+          <h3>Downloadable Resources</h3>
+          <p>Free worksheets, playlists, and motivational wallpapers to keep you inspired.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="spotlight container">
+      <h2>Featured Mentors</h2>
+      <div class="mentors-grid">
+        <div class="mentor-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="mentor">
+          <h4>Alex Morgan</h4>
+          <p>Career Coach & Startup Mentor</p>
+          <a href="mentors.html" class="link">View Profile</a>
+        </div>
+        <div class="mentor-card">
+          <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=400&q=80" alt="mentor">
+          <h4>Priya Shah</h4>
+          <p>Life Coach & Wellness Mentor</p>
+          <a href="mentors.html" class="link">View Profile</a>
+        </div>
+        <div class="mentor-card">
+          <img src="https://images.unsplash.com/photo-1546525848-3ce03ca516f6?auto=format&fit=crop&w=400&q=80" alt="mentor">
+          <h4>Jordan Lee</h4>
+          <p>Growth & Mindset Trainer</p>
+          <a href="mentors.html" class="link">View Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses-preview container">
+      <h2>Popular Courses</h2>
+      <div class="courses-grid">
+        <article class="course-card">
+          <img src="https://images.unsplash.com/photo-1505238680356-667803448bb6?auto=format&fit=crop&w=800&q=80" alt="course">
+          <div class="course-body">
+            <h3>Build a Resilient Mindset</h3>
+            <p>Short lessons, practical exercises, and daily prompts to stay consistent.</p>
+            <div class="course-actions">
+              <button class="btn btn-sm" data-course="Resilient Mindset" onclick="openEnroll(event)">Enroll</button>
+              <a class="link" href="courses.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="course-card">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80" alt="course">
+          <div class="course-body">
+            <h3>Launch Your First Side Project</h3>
+            <p>A mentor-led, step-by-step course to ship your idea in 8 weeks.</p>
+            <div class="course-actions">
+              <button class="btn btn-sm" data-course="Side Project" onclick="openEnroll(event)">Enroll</button>
+              <a class="link" href="courses.html">Details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="resources container">
+      <h2>Free Resources</h2>
+      <div class="resources-grid">
+        <a class="resource" href="https://unsplash.com/s/photos/motivation" target="_blank">Inspiring Photos (Unsplash)</a>
+        <a class="resource" href="https://www.pexels.com/search/motivation/" target="_blank">Motivational Videos (Pexels)</a>
+        <a class="resource" href="https://www.pexels.com/search/wallpaper/" target="_blank">Downloadable Wallpapers</a>
+      </div>
+    </section>
+
+    <section class="cta container">
+      <h2>Ready to level up?</h2>
+      <p>Sign up to access mentors, enroll in courses, and download exclusive motivation packs.</p>
+      <a href="contact.html" class="btn btn-primary">Get Started</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid footer-worldclass">
+    <div class="footer-col footer-brand">
+  <img src="../LOGO/iconlogosecondary.png" alt="Deffyant" class="logo footer-logo logo-wordmark">
+  <p class="muted">Deffyant — Mentorship & Motivation. Connect with mentors, enroll in high-impact courses, and download motivational resources.</p>
+      </div>
+
+      <div class="footer-col footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="mentors.html">Find Mentors</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-resources">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="https://unsplash.com/s/photos/motivation" target="_blank">Inspiring Photos</a></li>
+          <li><a href="https://www.pexels.com/search/motivation/" target="_blank">Motivational Videos</a></li>
+          <li><a href="#">Worksheets & Prompts</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>Stay Updated</h4>
+        <p class="muted">Subscribe to our newsletter for course previews and motivational packs.</p>
+        <form id="subscribe-form" class="subscribe-form">
+          <input type="email" id="subscribe-email" placeholder="you@domain.com" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+
+        <div class="social">
+          <a href="#" class="social-link" aria-label="Instagram" data-href="https://instagram.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#" class="social-link" aria-label="Twitter" data-href="https://twitter.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0016.5 3c-2.5 0-4.5 2.27-3.9 4.63A12.94 12.94 0 013 4s-4 9 5 13a13 13 0 01-8 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#" class="social-link" aria-label="LinkedIn" data-href="https://linkedin.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-14h4v2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="11" rx="1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 4h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#" class="social-link" aria-label="YouTube" data-href="https://youtube.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46A2.78 2.78 0 001.47 6.42 29.09 29.09 0 001 12a29.09 29.09 0 00.47 5.58 2.78 2.78 0 001.94 1.96C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 001.94-1.96A29.09 29.09 0 0023 12a29.09 29.09 0 00-.46-5.58z" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 15l5-3-5-3v6z" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+
+  <p class="muted small">&copy; <span id="year"></span> Deffyant. All rights reserved. <a href="#" class="muted">Privacy</a> · <a href="#" class="muted">Terms</a></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <div id="enroll-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeEnroll()">×</button>
+      <h3 id="modal-course-title">Enroll</h3>
+      <p>Enter your email to reserve a spot and receive course preview.</p>
+      <form id="enroll-form">
+        <input type="email" id="enroll-email" placeholder="you@domain.com" required>
+        <button class="btn btn-primary" type="submit">Reserve Spot</button>
+      </form>
+      <p id="enroll-msg" class="muted"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "Deffyant - Mentorship & Motivation",
+  "short_name": "Deffyant",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#ff7a59",
+  "icons": [
+    {
+      "src": "../LOGO/iconlogosecondary.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../LOGO/iconlogosecondary.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

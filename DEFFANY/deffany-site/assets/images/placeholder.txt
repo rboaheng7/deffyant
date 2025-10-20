@@ -1,0 +1,1 @@
+Place any local images or icons here. The site's header references the logo in ../LOGO/mainlogoprimarytransparent.png — you can copy a logo from the LOGO folder into this folder if you prefer local references.
